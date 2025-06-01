@@ -18,6 +18,7 @@ spring:
             - Path=/serviceB/**
 
 
+
 # Routing Logic:
 - Requests to http://localhost:8093/serviceA/** → Microservice1 (http://localhost:8091/)
 - Requests to http://localhost:8093/serviceB/** → Microservice2 (http://localhost:8092/)
