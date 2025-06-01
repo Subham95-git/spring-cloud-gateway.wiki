@@ -1,6 +1,6 @@
 = 📌 Key Features
 
-✔️ Reactive API Gateway using WebFlux
-✔️ Dynamic routing based on request path
-✔️ Microservice-ready architecture for scalabilit
+* ✔️ ((*Reactive API Gateway*)) using WebFlux
+* ✔️ ((*Dynamic routing*)) based on request path
+* ✔️ ((*Microservice-ready architecture*)) for scalabilit
 
